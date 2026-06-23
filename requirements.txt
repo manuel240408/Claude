@@ -1,0 +1,29 @@
+# ════════════════════════════════════════════════
+#  J.A.R.V.I.S. v5.0 — Dependencias
+#  Instala con:  pip install -r requirements.txt
+# ════════════════════════════════════════════════
+
+# Voz — síntesis y reconocimiento
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.13
+
+# Audio alternativo (si PyAudio falla)
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Sistema
+psutil>=5.9.0
+
+# Música / YouTube
+yt-dlp>=2024.1.1
+pygame>=2.5.0
+
+# Requests HTTP (clima, noticias, IA)
+requests>=2.31.0
+
+# IA local (Ollama Python client)
+ollama>=0.1.7
+
+# Noticias RSS
+feedparser>=6.0.10
